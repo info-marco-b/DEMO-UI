@@ -1,0 +1,7 @@
+---
+description: Configurazione e connessione a MongoDB tramite Node.js
+globs: lib/mongodb.ts, **/*.db.ts
+---
+- Usa esclusivamente `process.env.MONGODB_URI` per la stringa di connessione.
+- Implementa il pattern Singleton per evitare connessioni multiple in sviluppo.
+- Utilizza il driver nativo di MongoDB o Mongoose come indicato nel file di tutorial.

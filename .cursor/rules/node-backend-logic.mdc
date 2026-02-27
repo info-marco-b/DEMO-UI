@@ -1,0 +1,7 @@
+---
+description: Convenzioni per la logica backend in ambiente Node.js
+globs: **/*.server.ts, app/actions/**/*
+---
+- Usa codice TypeScript asincrono (async/await) per tutte le operazioni sul database.
+- Centralizza la gestione degli errori per evitare crash del processo Node.
+- Mantieni la logica di accesso ai dati separata dai componenti UI[cite: 7, 16].

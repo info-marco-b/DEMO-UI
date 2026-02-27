@@ -1,0 +1,11 @@
+[
+    {
+        "molecola_title": "Accordeon Con Card",
+        "molecola_code": "accordeon_con_card",
+        "id": "COMPO+2026-02-25_18-41-59",
+        "nome": "card",
+        "exampleTitle": "In Card",
+        "childIndex": "0",
+        "mytsx": "src/app/(builder)/_components/examples/accordion/accordion-example.tsx"
+    }
+]

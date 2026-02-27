@@ -1,0 +1,7 @@
+---
+description: Standard per la creazione di API endpoint e gestione collezioni MongoDB
+globs: app/api/**/*.ts, pages/api/**/*.ts
+---
+- Segui una struttura modulare per gli endpoint API.
+- Implementa la validazione dei dati prima di ogni operazione di scrittura sulle collezioni.
+- Ogni risposta API deve includere un codice di stato HTTP appropriato e un corpo JSON coerente.

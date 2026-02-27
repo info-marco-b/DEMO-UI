@@ -1,0 +1,11 @@
+[
+  {
+    "molecola_title": "Card Login",
+    "molecola_code": "Card_login",
+    "id": "COMPO+2026-02-25_18-02-17",
+    "nome": "card",
+    "exampleTitle": "Login",
+    "childIndex": "0",
+    "mytsx": "src/app/(builder)/_components/examples/card/card-example.tsx"
+  }
+]
