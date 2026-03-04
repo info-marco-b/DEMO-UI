@@ -176,6 +176,15 @@ const exampleEntries = [
         "@/app/(builder)/_components/examples/sidebar-new/sidebar-new-example"
       ).then((mod) => mod.SidebarNewExample),
   },
+  {
+    id: "sidebar-icon",
+    label: "Sidebar Icon",
+    tsxPath: "src/app/(builder)/_components/examples/sidebar-icon/sidebar-icon-new-example.tsx",
+    loader: () =>
+      import(
+        "@/app/(builder)/_components/examples/sidebar-icon/sidebar-icon-new-example"
+      ).then((mod) => mod.SidebarIconNewExample),
+  },
 ] as const
 
 const sidebarCatalogOptions = [
